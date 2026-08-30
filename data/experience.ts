@@ -8,6 +8,18 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
+    logo:"/astro-logo.png",
+    company:"Astrographic Industries",
+    position: "Digital Print Technician and Workplace Technology Support",
+    years: "May 2026 – Present",
+    description:
+    "• Operate digital printing and finishing equipment within the digital production department.\n"+
+    "• Perform routine maintenance and troubleshooting of digital printing equipment.\n" +
+    "• Assist in the setup and calibration of printing equipment for various print jobs.\n" +
+    "• Provide technical support for workplace technology, including computer systems, software applications, and network connectivity.\n" +
+    "• Troubleshoot hardware and software issues, providing timely solutions to minimize downtime." 
+  },
+  {
     logo: "/staples-logo.png",
     company: "Staples Coquitlam Canada",
     position: "Sales Associate",
@@ -31,5 +43,6 @@ export const experience: ExperienceItem[] = [
     "• Performed manual QA testing by executing test cases, identifying bugs, and documenting issues in detailed test reports.\n" +
     "• Participated in daily stand-up meetings and collaborated with team members using Slack.\n" +
     "• Worked within a collaborative development environment following coding standards and basic Agile practices."
-}
+},
+
 ];
