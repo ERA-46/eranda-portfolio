@@ -32,7 +32,7 @@ export default function Education() {
                   animation: `fadeUp 0.5s ease forwards ${index * 100 + 100}ms`,
                 }}
               >
-                <div className="shrink-0 w-10 h-10 rounded-lg border border-gray-100 bg-white flex items-center justify-center p-1.5 self-start">
+                <div className="shrink-0 w-20 h-20 rounded-lg border border-gray-100 bg-white flex items-center justify-center p-1.5 self-start">
                   <img
                     src={item.logo}
                     alt={item.college}
