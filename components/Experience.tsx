@@ -66,6 +66,17 @@ export default function Experience() {
                   <p className="text-sm text-gray-500 leading-relaxed whitespace-pre-line">
                     {item.description}
                   </p>
+
+                  {item.link && (
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 mt-3 text-sm hover:text-orange-600 transition-colors"
+                    >
+                      Visit website ↗
+                    </a>
+                  )}
                 </div>
               </div>
             ))}

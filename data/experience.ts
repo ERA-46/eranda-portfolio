@@ -4,20 +4,34 @@ export type ExperienceItem = {
   position: string;
   years: string;
   description: string;
+  link?: string;
 };
 
 export const experience: ExperienceItem[] = [
   {
+    logo:"/ej-tech-logo.png",
+    company:"EJ Tech Solutions",
+    position: "Founder",
+    years: "Mar 2026 – Present",
+    link: "https://ejtechno.com",
+    description:
+    "• IT support: computer setup, software troubleshooting, virus removal, data backup, and custom PC builds\n"+
+    "• Web services: custom business websites, Google Business Profile setup, SEO, and website maintenance\n"+
+    "• Installations: dashcams, indoor and outdoor security cameras, smart home devices, and WiFi setup" 
+  },
+  {
     logo:"/astro-logo.png",
     company:"Astrographic Industries",
     position: "Digital Print Technician and Workplace Technology Support",
-    years: "May 2026 – Present",
+    years: "July 2026 – Present",
     description:
     "• Operate digital printing and finishing equipment within the digital production department.\n"+
-    "• Perform routine maintenance and troubleshooting of digital printing equipment.\n" +
-    "• Assist in the setup and calibration of printing equipment for various print jobs.\n" +
-    "• Provide technical support for workplace technology, including computer systems, software applications, and network connectivity.\n" +
-    "• Troubleshoot hardware and software issues, providing timely solutions to minimize downtime." 
+    "• Review work orders to check job specifications, select the correct materials and colour combinations, and meet delivery deadlines.\n" +
+    "• Diagnose and repair print and production equipment through manual troubleshooting of mechanical, electrical, and calibration faults.\n" +
+    "• Diagnose and resolve hardware, software, printing, user account, email, and network connectivity issues, as well as handle routine basic troubleshooting.\n" +
+    "• Install, configure, and deploy computers, peripherals, operating systems, business applications, and third-party software integrations.\n" +
+    "• Operate print management and RIP software, handle graphic file preparation, and optimize print settings across various materials and applications.\n" +
+    "• Maintain consistent print quality and color accuracy through routine calibration, material selection, and adherence to project specifications."
   },
   {
     logo: "/staples-logo.png",
